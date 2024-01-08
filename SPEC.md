@@ -13,12 +13,18 @@ Här kanske vi kan speca upp vad som ska byggas, krav och nice-to-have features 
 ## Arkitektur
 En första miro-skiss finns [här](https://miro.com/app/board/uXjVNAbSF2k=/?share_link_id=951987600780) (observera att detta bara är tänkt som en start och utfördes utan diskusioner av en person under mellandagarna...) 
 ![Project Spider](https://github.com/magello-group/konsult-feedback/assets/9447719/bdc1ec99-c1be-415a-b3b5-512de6c68d75)
+### Backend
+Spring boot känns mer eller mindre givet, och Kotlin så det blir lite mer spicy 
+### Frontend
+React? 
 ### Databas
 Kan vara värt att fundera på vilken typ av DB som är lämplig, det skulle eventuelt vara bra och kul att köra mongoDB? 
+Behövs liquibase?
 
-
-
-## Deployment
+## Ops
+### Byggverktyg
+Github actions är nice
+### Miljö
 Förslagsvis kör vi detta i azure
 
 ## Framtid
