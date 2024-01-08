@@ -1,6 +1,9 @@
 # Teknisk specifikation
 Här kanske vi kan speca upp vad som ska byggas, krav och nice-to-have features som kan byggas framöver.
 
+Om appen fungerar bra och blir uppskattad är tanken att eventuellt paketera och produktifiera denna. Kan vara bra att ha i bakhuvudet under utveckling, så att vi försöker hålla koden förvaltningsbar.
+
+
 ## Krav
 * Inloggning med SSO via AzureAD för våra anställda
 * Startsida med val av roll/bakgrund för externa, dvs kund/medarbetare/etc...
@@ -26,6 +29,3 @@ Behövs liquibase?
 Github actions är nice
 ### Miljö
 Förslagsvis kör vi detta i azure
-
-## Framtid
-Om appen fungerar bra och blir uppskattad är tanken att eventuellt paketera och produktifiera denna. Kan vara bra att ha i bakhuvudet under utveckling, så att vi försöker hålla koden förvaltningsbar.
