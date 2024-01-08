@@ -7,7 +7,8 @@ Här kanske vi kan speca upp vad som ska byggas, krav och nice-to-have features 
 * Feedback ska rensas automagiskt för folk som inte längre finns i azureAD (folk som slutat etc) för att undvika gdpr-strul
 * Visualisering via s.k spindel-diagram, [exempelvis](https://apexcharts.com/javascript-chart-demos/radar-charts/basic/)
 * Konfigurerbara beskrivningar för inmatningsfälten via property-fil eller liknande (obs att endast formulering/stavning ska ändras, INTE vad fältet syftar till, dvs innehållet i det ifyllda ändras inte på detta vis)
-
+* Regresionstester (typ se till att testtäckningen är >80% så folk vågar peta på koden även i framtiden utan att allt rasar)
+* Dokumenterade deployment-flöden for great good
 
 En första miro-skiss finns [här](https://miro.com/app/board/uXjVNAbSF2k=/?share_link_id=951987600780) (observera att detta bara är tänkt som en start och utfördes utan diskusioner av en person under mellandagarna...) 
 ![Project Spider](https://github.com/magello-group/konsult-feedback/assets/9447719/bdc1ec99-c1be-415a-b3b5-512de6c68d75)
