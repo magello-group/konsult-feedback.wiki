@@ -10,7 +10,7 @@ Användare
 
 **Feedbackgivaren**: Det finns två typer av feedbackgivare - kund och kollega. Detta för att kunna filtrera enligt ovan. Feedbackgivaren får en länk via sms eller mail som öppnar ett svarsformulär. 
 
-**Admin**: Den med administratörsroll kan ändra i texter, ge eller ta bort andra administratörsroll  
+**Admin**: Den med administratörsroll kan ändra i texter, ge eller ta bort andra administratörsroll. OM vi skapar appen med "produkttänk" är det även Admin som laddar upp logo, väljer färger och annat som kan brandas.  
 
 **Delgiven**: Om Magelliten valt att dela sin spindel med andra Magelliter kan dessa personer se hens resultat. 
 
