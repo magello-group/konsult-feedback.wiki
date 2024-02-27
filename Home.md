@@ -4,15 +4,15 @@ Livslångt lärande, ständiga förbättringar och inte minst personlig utveckli
 
 Nedan några idéer:
 
-Användare
+Användare (har konto)
 
 **Magelliten:** personen som vill få feedback. Denna person loggar in till sitt personliga diagram och ska kunna generera en länk som skickas till den som ska svara, "Feedbackgivaren" (se nedan). Magelliten ska även kunna göra en självskattning och se hur feedbackgivaren/arna svarat. Om möjligt ska man kunna välja att se samtliga svar man fått i samma diagram, eller enskilda. Eventuellt även välja datumintervall. Även välja olika typer av feedbackgivare. Magelliten kan även välja att dela med sin konsultchef. 
 
-**Feedbackgivaren**: Det finns två typer av feedbackgivare - kund och kollega. Detta för att kunna filtrera enligt ovan. Feedbackgivaren får en länk via sms eller mail som öppnar ett svarsformulär. 
+**Feedbackgivaren**: (one-time-show) Det finns två typer av feedbackgivare - kund och kollega. Detta för att kunna filtrera enligt ovan. Feedbackgivaren får en länk via sms eller mail som öppnar ett svarsformulär. 
 
-**Admin**: Den med administratörsroll kan ändra i texter, ge eller ta bort andra administratörsroll. OM vi skapar appen med "produkttänk" är det även Admin som laddar upp logo, väljer färger och annat som kan brandas.  
+**Admin** (har konto): Den med administratörsroll kan ändra i texter, ge eller ta bort andra administratörsroll. OM vi skapar appen med "produkttänk" är det även Admin som laddar upp logo, väljer färger och annat som kan brandas.  
 
-**Delgiven**: Om Magelliten valt att dela sin spindel med andra Magelliter kan dessa personer se hens resultat. 
+**Delgiven** (har konto, eller?): Om Magelliten valt att dela sin spindel med andra Magelliter kan dessa personer se hens resultat. 
 
  
 
