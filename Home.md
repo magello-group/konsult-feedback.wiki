@@ -16,6 +16,9 @@ se samtliga svar man fått i samma diagram, eller enskilda. Eventuellt även vä
 
 **Delgiven** (har konto, eller?): Om Magelliten valt att dela sin spindel med andra Magelliter kan dessa personer se hens resultat. 
 
+***
+
+
 <img width="988" alt="Screenshot 2024-02-29 at 11 38 11" src="https://github.com/magello-group/konsult-feedback/assets/18533406/0e497fc8-2045-4d5e-9527-cd417a0e8672">
 
 * Landing page är en action-lista
