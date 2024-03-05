@@ -34,6 +34,8 @@ Göra en ruff prototyp i Figma,Powerpoint eller papper
 Bestämma MVP 
 bestämma Teknikstack och vem som ska göra vad
 
+https://www.figma.com/file/lWWm3NwP2p1yVMvZZ8Rdc5/Untitled?type=design&node-id=2%3A134&mode=dev&t=wltKKkWbfAlf75Jo-1
+
 
 
  
